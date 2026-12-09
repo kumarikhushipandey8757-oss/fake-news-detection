@@ -2,7 +2,7 @@
 
 A machine learning project that classifies news text as real or fake, with a Streamlit web app.
 
-**Live demo:** YOUR-STREAMLIT-LINK
+**Live demo:** https://fake-news-detection-aubcdxr3mwuyshfluq5w2y.streamlit.app/
 
 ## Dataset
 [Fake and Real News Dataset](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset) from Kaggle (Clément Bisaillon). About 44,000 articles after cleaning (22,848 fake, 21,210 real).
