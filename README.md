@@ -23,6 +23,16 @@ A machine learning project that classifies news text as real or fake, with a Str
 - Precision and recall: 0.98-0.99 for both classes
 - Confusion matrix: 4,183 real and 4,475 fake correctly classified. 59 real were flagged as fake, and 95 fake were missed.
 
+## Model comparison
+
+| Model | Accuracy | F1 |
+|---|---|---|
+| Logistic Regression | 98.25% | 0.9831 |
+| Naive Bayes | 94.54% | 0.9475 |
+| Linear SVM | 99.07% | 0.9910 |
+
+Linear SVM scored highest, but I deployed Logistic Regression because it gives probability scores, which the app shows as a confidence percentage. The accuracy difference is under 1%.
+
 ## What the model learned
 The strongest "fake" signals were words like `video`, `image`, `featured image`, `getty images` and `watch`. The strongest "real" signals were `said`, `told reporters`, `spokesman` and weekday names. So it mostly learns the **writing style of the sources**, not whether claims are true.
 
@@ -43,3 +53,4 @@ The strongest "fake" signals were words like `video`, `image`, `featured image`,
 pip install -r requirements.txt
 streamlit run app/app.py
 ```
+
